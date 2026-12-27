@@ -1,0 +1,13 @@
+Company Policies Overview
+
+1. Mobile Policy
+Employees may use company-issued mobile devices for work-related communication and approved business applications. Personal use should remain minimal and must not interfere with productivity or security. Lost or stolen devices must be reported to IT immediately.
+
+2. Smoking Policy
+Smoking, vaping, and the use of tobacco products are strictly prohibited inside company buildings, near entryways, and inside all company-owned or leased vehicles. Designated outdoor smoking areas must be used.
+
+3. Data Privacy & Security Policy
+All internal manuals, project summaries, and client records are confidential. Employees must not upload private company documents to unauthorized public AI services or external cloud storage platforms.
+
+4. Remote Work Policy
+Eligible employees may work remotely up to two days per week with manager approval. Employees must use the company VPN when accessing internal systems from external networks.
